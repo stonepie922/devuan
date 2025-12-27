@@ -1,0 +1,1927 @@
+Package: x11proto-core-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-core-dev_2024.1-1~bpo+1_all.deb
+Size: 3480
+MD5sum: 698876725a9e6c573c32e281740309dc
+SHA1: 504f6e478054ca2fcb6506f306466b9d840428b0
+SHA256: bcd99b83ff33b414df80c4b91abd3c669421f0c5af88d18703fa09857136fe26
+SHA512: b46f83ad7e9079b6f36055a525b6684e1b96220edd6a164e280ab7ec856d192045eff7c297f3fda5d8ab102c1070bd1e022980b8417dcae7b494f9aa885279fa
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 1697
+Provides: x11proto-core-dev (= 2024.1-1~bpo+1), x11proto-dri2-dev (= 2024.1-1~bpo+1), x11proto-fonts-dev (= 2024.1-1~bpo+1), x11proto-gl-dev (= 2024.1-1~bpo+1), x11proto-input-dev (= 2024.1-1~bpo+1), x11proto-kb-dev (= 2024.1-1~bpo+1), x11proto-present-dev (= 2024.1-1~bpo+1), x11proto-randr-dev (= 2024.1-1~bpo+1), x11proto-record-dev (= 2024.1-1~bpo+1), x11proto-render-dev (= 2024.1-1~bpo+1), x11proto-scrnsaver-dev (= 2024.1-1~bpo+1), x11proto-video-dev (= 2024.1-1~bpo+1), x11proto-xext-dev (= 2024.1-1~bpo+1), x11proto-xf86dga-dev (= 2024.1-1~bpo+1), x11proto-xf86dri-dev (= 2024.1-1~bpo+1), x11proto-xf86vidmode-dev (= 2024.1-1~bpo+1), x11proto-xinerama-dev (= 2024.1-1~bpo+1)
+Depends: xorg-sgml-doctools (>= 1:1.5)
+Breaks: x11proto-core-dev (<< 2018.3), x11proto-dri2-dev (<< 2018.3), x11proto-fonts-dev (<< 2018.3), x11proto-gl-dev (<< 2018.3), x11proto-input-dev (<< 2018.3), x11proto-kb-dev (<< 2018.3), x11proto-present-dev (<< 2018.3), x11proto-randr-dev (<< 2018.3), x11proto-record-dev (<< 2018.3), x11proto-render-dev (<< 2:2018.3), x11proto-scrnsaver-dev (<< 2018.3), x11proto-video-dev (<< 2018.3), x11proto-xext-dev (<< 2018.3), x11proto-xf86dga-dev (<< 2018.3), x11proto-xf86dri-dev (<< 2018.3), x11proto-xf86vidmode-dev (<< 2018.3), x11proto-xinerama-dev (<< 2018.3)
+Replaces: x11proto-core-dev (<< 2018.3), x11proto-dri2-dev (<< 2018.3), x11proto-fonts-dev (<< 2018.3), x11proto-gl-dev (<< 2018.3), x11proto-input-dev (<< 2018.3), x11proto-kb-dev (<< 2018.3), x11proto-present-dev (<< 2018.3), x11proto-randr-dev (<< 2018.3), x11proto-record-dev (<< 2018.3), x11proto-render-dev (<< 2:2018.3), x11proto-scrnsaver-dev (<< 2018.3), x11proto-video-dev (<< 2018.3), x11proto-xext-dev (<< 2018.3), x11proto-xf86dga-dev (<< 2018.3), x11proto-xf86dri-dev (<< 2018.3), x11proto-xf86vidmode-dev (<< 2018.3), x11proto-xinerama-dev (<< 2018.3)
+Filename: dists/excalibur/pool/main/all/x11proto-dev_2024.1-1~bpo+1_all.deb
+Size: 593132
+MD5sum: 0d8e2c5b50e8b97b336cc1511f69b35f
+SHA1: 5d9c119278075433ec25ebc53273c07b5489942e
+SHA256: 0c8026ba712c6a11d2d54df14104f7201c8604bffc0996fad5be24d7723a205d
+SHA512: 19bcae59ca3ec6943034916fb76b2a6820f08498a913b7608565c46f261d8c9747b882c4adc16865ae3e4d8c9ca53286e5e17276c63eb2acbbc985ef34a65f57
+Homepage: https://www.x.org/
+Description: X11 extension protocols and auxiliary headers
+ This package provides development headers describing the wire protocol
+ for the X11 core and extension protocols, and also provides a number of
+ utility headers, used to abstract OS-specific functions.
+ .
+ More information about X.Org can be found at:
+ <URL:https://www.X.org>
+ .
+ This package is built from the X.org xorgproto module.
+
+Package: x11proto-dri2-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-dri2-dev_2024.1-1~bpo+1_all.deb
+Size: 3480
+MD5sum: 31c4b062c316d3a8efd5d38458a8a00a
+SHA1: a2aaeedf38ebf1a191b108a019f79fd2c70d9497
+SHA256: 210c31a1b63e5c45771be23f6d5395029f8f522b14f72dd08f80590cf96d2a6c
+SHA512: 5fc8d329be40ecfba6a65f21acfa5a0d45e81e97d6db4eec783e1c878ab0ca3ddc10972465932611e359aeb6d1b33cc4106689b7e2103719393af00de4c449fa
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-fonts-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-fonts-dev_2024.1-1~bpo+1_all.deb
+Size: 3480
+MD5sum: 41cdaec7ebca1065b0658436aab16820
+SHA1: e2cfe80a625c2aae531a1cb9f1bf6a548bc6888e
+SHA256: 199cd02c1c4d940f8b65c27fafd35bb1acd7c3a9713c978dca2fb337787387d7
+SHA512: 970011479dcd0807edec3718b1ea5dfd92914a7043683a0b0a9109a41aabeb21ac115e497b60ac6f7db8ff30cb936d576736f22bfc8abeb658a10afa4656e7a4
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-gl-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-gl-dev_2024.1-1~bpo+1_all.deb
+Size: 3480
+MD5sum: f3886718c6e96cd7eee458c1026f4b9c
+SHA1: 21eb0723e291768649c40da5f1335d720f250dd0
+SHA256: 60edab57118d409005bc55d97560f5d0f6a9b23f4e0291a98661aa3d316469bc
+SHA512: 37d2b372250c0601e9009bd1d98682f34f230ffe4d1cdd154ffc72d2c388dc4c426889d3e7c632d2a7b031467cea94d75d183baf06fa948f21818ce7d8fae089
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-input-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-input-dev_2024.1-1~bpo+1_all.deb
+Size: 3484
+MD5sum: e6df5024cc13ddf58cabc0461a7077a7
+SHA1: b49f58d8f007b885460648337a5c9d26d4db2219
+SHA256: 2eb68ca602be80b977ebdd343cd77ce59ae9aa470c659ab13baa2e47e147e0f8
+SHA512: 4cf57465e10de277022ac951be3c06e1a9fa646362ec9ef3bf17c19511f60e97aa99bb34679005d5e6f8ad7f598d97b8d0dc41a2d2f4677ab6a68a2091c4cc74
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-kb-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-kb-dev_2024.1-1~bpo+1_all.deb
+Size: 3480
+MD5sum: 527dca51337ab3afd597eba2d1dced3d
+SHA1: a8f14b979b37935116c3e530c556d49ea5886c1d
+SHA256: 8a7eeab9706d5889a99822bf84d04ba3a64516cd71c3f2396f5b49caa996d091
+SHA512: e3ba1bfc47c671a6d6b4bf17d919e0e1a40e50f64849d641dad816cb26427622e14ca508470530496eb84d6ec30821daf14dae6ba34e66d4192bbb71ed3c54d1
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-present-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-present-dev_2024.1-1~bpo+1_all.deb
+Size: 3488
+MD5sum: 298f11be929d4b86d932d938c40198aa
+SHA1: 94ad5adc8d14391ed730ce4a9bce48df9ca5e59a
+SHA256: 6d3577b7a6131c20d3300fd28a4144da89af15efc013fb05f28caa54568491ff
+SHA512: afe3e6de2fff75dd5a8b1b9268acea589a637cdaaae96a5036b81943d5d4495852ef96884051b97d296c0e507319db41fd5a066884938b46d421f6b82f9b99b6
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-randr-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-randr-dev_2024.1-1~bpo+1_all.deb
+Size: 3488
+MD5sum: 39077b7f50a86917657bd099527f52db
+SHA1: 656f78693f96b0995ae1347e75b8d1ff00ce4509
+SHA256: ad124eb4f77db9a26aae4e3f05f71a7ad1be862e0ed99e22635833370a519924
+SHA512: 305bba040737e188bdc2746163a97fcfc14bfe8b80843d88377bb148ea4140f0fa01a25cd913fdc2d154b9e651ae3128fde62642ce34b455a909fd672f08409d
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-record-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-record-dev_2024.1-1~bpo+1_all.deb
+Size: 3484
+MD5sum: 5f349899d9fa7031006a4130aba42fd1
+SHA1: bbacffd00219a480a54cc23372775c76661c7af6
+SHA256: 31785aa5c57c1cd3028ef6aecc6bd5c404a5c0314c4bfc9403909114ced02261
+SHA512: f35ee755da9213c9f912233659d62310c1d3f215cf40e54a34e40d5abac2ebceba84180b12f1e2d2d67c1ee93df1b054e06ac8f09f6915b278cd75f30fec7de4
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-render-dev
+Architecture: all
+Version: 2:2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto (2024.1-1~bpo+1)
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-render-dev_2024.1-1~bpo+1_all.deb
+Size: 3496
+MD5sum: baa4aade80991c85f04eaccc9c371607
+SHA1: 94d8ed0c01e9df609e84a260476e26f45c4f9995
+SHA256: 5d9ba96f447f75c8473910f40fef027207cf19d8215fe04f99eb0c1d15157e61
+SHA512: fc28b6c3c17bf24f076b166a2b8268f4ec36351a1b84b0c2723d6232221acb519ae104127dbae646979c6934f1b2742d41dffbc5ea154a08fdf4d1a90ddcc839
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-scrnsaver-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-scrnsaver-dev_2024.1-1~bpo+1_all.deb
+Size: 3492
+MD5sum: 9ee25fab155641c551f15b564a1dcd5b
+SHA1: a2203391e9b0efecb5c995678e0c2c16e2b2c0d1
+SHA256: 48315ef19e86afc617d1625dbb82359626a9eb8e219485948088ce08f53570bf
+SHA512: 923e88b7f02ccdbb27fa5291230995392d5477942978dbac5a913f82b767cf13705ac85fd39134f4321a73be20cc7d77d228d3c28004bf94f02ad3c191965972
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-video-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-video-dev_2024.1-1~bpo+1_all.deb
+Size: 3492
+MD5sum: fe98cfa79e62f693aaf74ea342855441
+SHA1: 2f9b1d64bae3f0e6583d8346dd979812fd5d7111
+SHA256: 7c829b8052771400a06a10915585f14a6500a9660978caffea90d5351c58834a
+SHA512: b2bfe2f33f21b04d443ae695fc221404980d8217fa5a20aab77332782bb4e5e9672589cd1fe21285bcd412051194cb5f16304f2e429344c63fe742015f26cb22
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-xext-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-xext-dev_2024.1-1~bpo+1_all.deb
+Size: 3476
+MD5sum: 0e91f58ec4be57c36a936943692d9cf5
+SHA1: 66682006a51c4575c0147e786333807782a13daa
+SHA256: 2b8e0feda240f75f8a9e3f3461bb49f20aef59cb2d65b41be1fa6c7ae7aabd2d
+SHA512: 4e78794115b3799292424012667699408008b9d53dd050c5cca25020f7d675d4f48bdb4c23ce38c327121b00775b3ac8ab19b4476fa6951c11c4cc65da273c3f
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-xf86dri-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-xf86dri-dev_2024.1-1~bpo+1_all.deb
+Size: 3484
+MD5sum: 985884bc715a3efea5ed7651fe030079
+SHA1: 9610f3fece4a55966739711458a0cf86c478feae
+SHA256: a1e5bc2baf4363af10aeaea756dc81921a30d93f5e93b8aae82f8f66c5b9b783
+SHA512: 3ff9508a06d35b776f65156a94f5a6858617a8bf2f15dd3ea93909a5385832f9bba3a86481a9f9c1381c5db557ce70b8d9537a5127a86d5f05b044a5752d92a5
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-xf86vidmode-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-xf86vidmode-dev_2024.1-1~bpo+1_all.deb
+Size: 3496
+MD5sum: 6fd247b20ce324c74f0875de89a7505e
+SHA1: 7ff31367fd1f8938babfcf4c1f10b6a32aba892b
+SHA256: 3b65bb739a51eb7efa3dac61b591a09004530d918bc6696b49c61b0ae72a51e4
+SHA512: d7ab6d5dd2ae5a09da6061a717edd9212ccfad11364bb776ae8ff8ace39907e4decf71e9c0cac91239d27a5c9d22f0db1182546814e29a6734672acb5eac597d
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: x11proto-xinerama-dev
+Architecture: all
+Version: 2024.1-1~bpo+1
+Multi-Arch: foreign
+Priority: optional
+Section: oldlibs
+Source: xorgproto
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 11
+Depends: x11proto-dev
+Filename: dists/excalibur/pool/main/all/x11proto-xinerama-dev_2024.1-1~bpo+1_all.deb
+Size: 3492
+MD5sum: 9f564a7abc03db83743eb4db9f19acce
+SHA1: 0dcd0e5531a88c205bca5c03fdbe5f3b84c0de09
+SHA256: a1b5fbc142807af995444cfa3ca4567ded977518992019485f660abefdf5804a
+SHA512: 27e16c987c976be901d50955227e5f21c1106458dfdbed501ce51024733ccc3ff28522a93b9cf42fd6f661b9b018f94821b21bd4dc4e2ed1d751fb205fb53bb7
+Homepage: https://www.x.org/
+Description: transitional dummy package
+ This is a transitional dummy package, it can be safely removed.
+
+Package: xlibre-dev
+Architecture: all
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 12
+Provides: xorg-dev (= 1:7.8+4)
+Depends: libfontenc-dev, libfs-dev, libice-dev, libsm-dev, libx11-dev, libxau-dev, libxaw7-dev, libxcomposite-dev, libxcursor-dev, libxdamage-dev, libxdmcp-dev, libxext-dev, libxfixes-dev, libxfont-dev, libxft-dev, libxi-dev, libxinerama-dev, libxkbfile-dev, libxmu-dev, libxmuu-dev, libxpm-dev, libxrandr-dev, libxrender-dev, libxres-dev, libxss-dev, libxt-dev, libxtst-dev, libxv-dev, libxvmc-dev, libxxf86dga-dev, libxxf86vm-dev, x11proto-dev, xserver-xlibre-dev, xtrans-dev
+Conflicts: xorg-dev
+Filename: dists/excalibur/pool/main/all/xlibre-dev_7.8+4_all.deb
+Size: 3176
+MD5sum: 3ba7f3f68e78f8bd514c2c954d336596
+SHA1: 4b5b81f21d60fa564a9819614507111efa7a5665
+SHA256: d1f4ecafe4e6a3b8d1c1a3986ad0b7bcbbb7f0a92b1e74f158c361190890c46d
+SHA512: fac1328bb07263754f6a9bccf4fba657eb12ae727e32203d6cd9ec3c03141f99b60be5b2cb57bcea276fac5182c1c0510c39fb2d644d140525f77595ae771929
+Homepage: https://github.com/X11Libre
+Description: XLibre X Window System development libraries
+ This metapackage provides the development libraries for the XLibre X Window
+ System.
+ .
+ X Window System design documentation, manual pages, library reference
+ works, static versions of the shared libraries, and C header files are
+ supplied by the packages depended on by this metapackage.
+ .
+ Note that this is a convenience package for users and is not a package for
+ Debian developers to have their package depend on.
+
+Package: xlibre-server-source
+Architecture: all
+Version: 2:25.0.0.12-1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 2935
+Provides: xorg-server-source (= 2:25.0.0.12-1)
+Conflicts: xorg-server-source
+Filename: dists/excalibur/pool/main/all/xlibre-server-source_25.0.0.12-1_all.deb
+Size: 2912648
+MD5sum: 2d0c3286ed9f2503074267ea70756d56
+SHA1: adf96afdad9402a2371a128b98832f7e13f5e293
+SHA256: 47130085b3bead62cd8aadb0e2d699b50dd5fa9b4de11dde7ae48ef21ecea0ce
+SHA512: f9c8837cf286cd2763a7bb93b273bcf0ca18c3cf24a6777450051bce3fc64cf15435fab65e68d713f9474ce08d29a88a81fe9cd026b4973aaaeb962ed6614ef7
+Homepage: https://github.com/X11Libre
+Description: XLibre X server - source files
+ This package provides original Debian (with Debian patches already
+ applied, and autotools files updated) sources for the XLibre ('XLibre')
+ X server shipped in a tarball.  This enables other projects re-using
+ X server codebase (e.g. VNC servers) to (re-)use officially
+ Debian-supported version of the X xserver for their builds.
+ .
+ Unless you are building a software product using X server sources,
+ you probably want xserver-xlibre and/or xserver-xlibre-core instead.
+
+Package: xlibre-x11-common
+Architecture: all
+Version: 1:7.8+4
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 275
+Provides: x11-common (= 1:7.8+4)
+Depends: lsb-base
+Conflicts: x11-common
+Filename: dists/excalibur/pool/main/all/xlibre-x11-common_7.8+4_all.deb
+Size: 215688
+MD5sum: 600e4070b02ef865770ee553cd66851d
+SHA1: 0632f8497bbdf0e878a34669883cea0513aaa6ba
+SHA256: 8d63dc9c94b113a0cc5152576d6e9c19aa7f968d285bda9c9681cc6d661b34f0
+SHA512: f6d7d3bb32453cb5932802ae0e025b34966d2fc6dbead3fc383a237a5f717459aa813c8df33fd106931a654b18d4f9e89a0b7f703ff291c3338642949606a2b8
+Homepage: https://github.com/X11Libre
+Description: X Window System (X.Org) infrastructure
+ x11-common contains the filesystem infrastructure required for further
+ installation of the X Window System in any configuration; it does not
+ provide a full installation of clients, servers, libraries, and utilities
+ required to run the X Window System.
+ .
+ A number of terms are used to refer to the X Window System, including "X",
+ "X Version 11", "X11", "X11R6", and "X11R7".  The version of X used in
+ Debian is derived from the version released by the X.Org Foundation, and
+ is thus often also referred to as "X.Org".  All of the preceding quoted
+ terms are functionally interchangeable in an Debian system.
+
+Package: xlibre-xbase-clients
+Architecture: all
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 12
+Provides: xbase-clients (= 1:7.8+4)
+Depends: x11-apps, x11-session-utils, x11-utils, x11-xkb-utils, x11-xserver-utils, xauth, xinit
+Suggests: x11-xfs-utils
+Conflicts: xbase-clients
+Filename: dists/excalibur/pool/main/all/xlibre-xbase-clients_7.8+4_all.deb
+Size: 3168
+MD5sum: 709d783da8b9ee46b6e55e5aaec6ff9c
+SHA1: dfebba884e1ee57b0f6964f6a6d94135ee18aff2
+SHA256: 61aae432197f7ce145f28f01a80c35b29d5f710e51cf798721c89de16764150f
+SHA512: 68616abecb02d547200c8cd4d2c723fad33d4cbd933c39e134379e57e7da71df26364705f7735bc73c8a08461abe11cce54a6dd8511df10ab72ccb56242e372e
+Homepage: https://github.com/X11Libre
+Description: miscellaneous X clients - metapackage
+ An X client is a program that interfaces with an X server (almost always via
+ the X libraries), and thus with some input and output hardware like a
+ graphics card, monitor, keyboard, and pointing device (such as a mouse).
+ .
+ This package provides a miscellaneous assortment of several dozen X clients
+ that ship with the X Window System.
+ .
+ This package is provided for transition from earlier Debian releases, the
+ programs formerly in xutils and xbase-clients having been split out in smaller
+ packages.
+
+Package: xlibre-xutils
+Architecture: all
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 12
+Provides: xutils (= 1:7.8+4)
+Depends: x11-utils, x11-xserver-utils, x11-session-utils, xfonts-utils
+Suggests: x11-xfs-utils
+Conflicts: xutils
+Filename: dists/excalibur/pool/main/all/xlibre-xutils_7.8+4_all.deb
+Size: 3044
+MD5sum: 1ba82804d472f3c19c8383c12201293c
+SHA1: 07297e71931d48c696d543710c12bf4d7d271747
+SHA256: caba183b2bb5cb1c57a974ade209250a51b1966889adf2a291d284d87f3521e1
+SHA512: 334defae7265487024d881d95b9cbea9abbfabfcd2c13443af66a6dc992a5e9cf9c60e6002926152b96b992e7fdff6c82c79eb835e18e4fa2c123724c1d54fa3
+Homepage: https://github.com/X11Libre
+Description: X Window System utility programs metapackage
+ xutils provides a set of utility programs shipped with the X Window System.
+ Many of these programs are useful even on a system that does not have any X
+ clients or X servers installed.
+ .
+ This package is provided for transition from earlier Debian releases, the
+ programs formerly in xutils and xbase-clients having been split out in smaller
+ packages.
+
+Package: xserver-xlibre-common
+Architecture: all
+Version: 2:25.0.0.12-1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 138
+Provides: xserver-common (= 2:25.0.0.12-1)
+Depends: xlibre-x11-common, xkb-data, x11-xkb-utils
+Recommends: xfonts-base, xauth
+Conflicts: xserver-common
+Replaces: xserver-xorg-core (<< 2:1.5.2)
+Filename: dists/excalibur/pool/main/all/xserver-xlibre-common_25.0.0.12-1_all.deb
+Size: 25276
+MD5sum: a213c25e7ad030fdf714646efbba88ca
+SHA1: 3ae24d0bfd105534712d6085ab532f6b5a33f66f
+SHA256: 311802adc2232006103ad63a75cce7c00c660907d97e74c01a8861848a74455d
+SHA512: f7c2d5366150eb87da737b594447f6111b4ad6e337972c664d1d28946098cb5fa91509fafd273b89aca233f33062483ad7b701443e00c43d16627e47e82c81d7
+Homepage: https://github.com/X11Libre
+Description: common files used by various X servers
+ This package provides files necessary for all XLibre based X servers.
+
+Package: xserver-xlibre-input-evdev-dev
+Architecture: all
+Version: 1:2.11.0.2-1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: xserver-xlibre-input-evdev
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 21
+Provides: xserver-xorg-input-evdev-dev (= 1:2.11.0.2-1)
+Conflicts: xserver-xorg-input-evdev-dev
+Filename: dists/excalibur/pool/main/all/xserver-xlibre-input-evdev-dev_2.11.0.2-1_all.deb
+Size: 4232
+MD5sum: 951331a5a19dd91eb525b00c1a0df432
+SHA1: 450ccba987f5331dd2fda5f2bb86f2e19cb3ff56
+SHA256: a8cc0db5ef238e6e9db9c481a8739b16c12f92b60c21780eea75c836d4c3740a
+SHA512: 711912dbc3ff2389b1abb14424aaf54ba066933e615e046bc93787d53870972ca324180e741a7fec4cabb4fb40b7cad3a4b692b7f76c5817896312b32167936a
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- evdev input driver (development headers)
+ This package provides the development headers for the evdev input driver
+ found in xserver-xlibre-input-evdev. Non-developers likely have little use
+ for this package.
+ .
+ This package is built from the XLibre xf86-input-evdev driver module.
+
+Package: xserver-xlibre-input-libinput-dev
+Architecture: all
+Version: 1.5.1.0-1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: xserver-xlibre-input-libinput
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 27
+Provides: xserver-xorg-input-libinput-dev (= 1.5.1.0-1)
+Conflicts: xserver-xorg-input-libinput-dev
+Filename: dists/excalibur/pool/main/all/xserver-xlibre-input-libinput-dev_1.5.1.0-1_all.deb
+Size: 5228
+MD5sum: b0f13bab2bf081dc6800f1618051329b
+SHA1: 03a87be3e726e3e1d488d0aae736460209bb0a21
+SHA256: 8aa2eadc22e1588b02c289dd6c3c0709c60ef7ee8485d6dd2b42a370c35bb364
+SHA512: 8912f47c80a6373dadee726d8a326c09fbfc70ca86a630fc0049527b8638e49ad56a6a551fc8ca1ad2ff98d789558f5e8a82979525ad14f0a6d6a302d7a32697
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- libinput input driver (development headers)
+ This package provides the development headers for the libinput input driver
+ found in xserver-xlibre-input-libinput. Non-developers likely have little use
+ for this package.
+ .
+ This package is built from the XLibre xf86-input-libinput driver module.
+
+Package: xserver-xlibre-input-synaptics-dev
+Architecture: all
+Version: 1.10.0.2-1
+Multi-Arch: foreign
+Priority: optional
+Section: libdevel
+Source: xserver-xlibre-input-synaptics
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 21
+Provides: xserver-xorg-input-synaptics-dev (= 1.10.0.2-1)
+Depends: x11proto-dev | x11proto-core-dev
+Conflicts: xserver-xorg-input-synaptics-dev
+Filename: dists/excalibur/pool/main/all/xserver-xlibre-input-synaptics-dev_1.10.0.2-1_all.deb
+Size: 4904
+MD5sum: b69674ab6101bbe22d9deb5150736d0a
+SHA1: a0965682dbd47fb8d1823f4c9c8697abbeb019c0
+SHA256: 97eb55ab8b42997fa6a2b44193cb7fe81c66b3d9e8e6a1300aa10590a98c730a
+SHA512: e2577f4fa888b8f09e9b23dc70b360edcc15a6dfe0920283ca426b8e7dbe7cf7d701f3ef9595e44f073ecfe9d2e53fc563a0f40046f625a2042ae22378e4a1ec
+Homepage: https://github.com/X11Libre
+Description: Synaptics TouchPad driver for XLibre server (development headers)
+ This package contains the development headers for the Synaptics input
+ driver found in xserver-xlibre-input-synaptics. Non-developers likely have
+ little use for this package.
+
+Package: xlibre
+Architecture: amd64
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 18
+Provides: x-window-system, x-window-system-core, xorg (= 1:7.8+4)
+Depends: xserver-xlibre (>= 1:7.8+4), libgl1, libgl1-mesa-dri, libglu1-mesa, xfonts-base, xfonts-100dpi, xfonts-75dpi, xfonts-scalable, x11-apps, x11-session-utils, x11-utils, x11-xkb-utils, x11-xserver-utils, xauth, xinit, xfonts-utils, xkb-data, xorg-docs-core, xterm | x-terminal-emulator
+Suggests: xorg-docs, x11-xfs-utils
+Conflicts: xorg
+Filename: dists/excalibur/pool/main/amd64/xlibre_7.8+4_amd64.deb
+Size: 3468
+MD5sum: 8236b0bdbe088f5e1237e3bc38a55d35
+SHA1: f3e4471f2da22ab393a64f21c8a4d1c8ba1b2ac5
+SHA256: 2378b8d7064a24a5e13115b1fda3173225204f017d8c0d6b7972bf56b35189f2
+SHA512: cd9da74154c4ae613528ef6f7cc430d1898b1684761cb298f1461b94f6fd606e8a913ef0f30d8c407ae6051a6946846a00931279eaaad478a292484381a1d886
+Homepage: https://github.com/X11Libre
+Description: XLibre X Window System
+ This metapackage provides the components for a standalone
+ workstation running the X Window System.  It provides the X libraries, an X
+ server, a set of fonts, and a group of basic X clients and utilities.
+ .
+ Higher level metapackages, such as those for desktop environments, can
+ depend on this package and simplify their dependencies.
+ .
+ It should be noted that a package providing x-window-manager should also
+ be installed to ensure a comfortable X experience.
+
+Package: xserver-xlibre-core-dbgsym
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 7270
+Depends: xserver-xlibre-core (= 2:25.0.0.12-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-core-dbgsym_25.0.0.12-1_amd64.deb
+Size: 6290012
+MD5sum: 908ced3e0026c73011e3d74cf20dc2f4
+SHA1: bc0426869cce5f5d55688a31754dd8fb27f1c258
+SHA256: e695fd067a38f7c47832e260684d55680e69d2845018519692125c8ff05e0ffc
+SHA512: 79597c519dc4d6377332a9533b3b81315e03c219a409d128a3d4e798380d27865f0102c09c78742db3962043442a58827ca6928e98ca96bf264cbb6a3bc5a2f1
+Description: debug symbols for xserver-xlibre-core
+Build-Ids: 0b267c6fc7c0ece802e3ad26a84cfb9bcf469b12 0d12abe37f2888eb278edddf853ad47fe72ba5cd 15b61bd52f05a4eb398465de6651db1e7ca8c994 1e4d4dbf89777f209f67eaf79ba22859dd8e9d8d 2c24eff25698016789ee9b83ad8570c93d63331d 6d22d1683eb34ea85b4c2f246ae6687a3b4fe813 9c745365ac62822f10bbebf45d96900c5e452eb2 a9fe0dfaf42f5a95fcfc343db705cc79cd280425 c0c5b74dd5b9605f5566df6b8184c3220732029f e6ebebc7c6c70a4085a2fd089b719e461c163f73 e90bc223f94ff61268d8b839e869cc6459a3e688 ec2a807f885bca23bcde27ad6b7890fc5448ceee fa7336ff9482e5981aaee613b22d5b84fc35d803
+
+Package: xserver-xlibre-core
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 4167
+Provides: xorg-input-abi-26, xorg-video-abi-25, xorg-video-abi-28, xserver-xorg-core (= 2:21.98), xserver-xorg-video-modesetting
+Depends: xserver-xlibre-common (>= 2:25.0.0.12-1), keyboard-configuration, udev (>= 149), libegl1, libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libdrm2 (>= 2.4.107-5~), libepoxy0 (>= 1.5.4), libeudev1 (>= 3.2.12), libgbm1 (>= 21.1.0), libgl1, libnettle8t64, libpciaccess0 (>= 0.12.901), libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libunwind8, libxau6 (>= 1:1.0.11), libxcvt0 (>= 0.1.0), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
+Recommends: libgl1-mesa-dri (>= 7.10.2-4), default-logind | logind, xcvt
+Suggests: xfonts-100dpi | xfonts-75dpi, xfonts-scalable
+Conflicts: xserver-xorg-core, xserver-xorg-input-evtouch, xserver-xorg-video-modesetting
+Breaks: libgl1-mesa-dri (<< 18.0.5), systemd (<< 226-4~), xserver-xorg (<< 1:7.7+10~)
+Replaces: xserver-xorg (<< 1:7.7+10~), xserver-xorg-video-modesetting
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-core_25.0.0.12-1_amd64.deb
+Size: 1417740
+MD5sum: 5b56cf421c1094f288ce9e4938dfb01a
+SHA1: fa1f91f96c8083da37eedf0685d1903c4a03c33c
+SHA256: d07b0d558aa198a5d2a00bffc2a0ec8625b9f27af309220709c49dcfcc8a71cd
+SHA512: d8bf7e0eea09fa7d9fcaef70c6a2e6205b96374eed5f35f70e7ca9cdf594b1acb1884c172fdc608e8c9d5236f1531c83f0072868dba6007b09ffc48ccac5a655
+Homepage: https://github.com/X11Libre
+Description: XLibre X server - core server
+ The XLibre X server is an X server for several architectures and operating
+ systems, which is derived from the XFree86 4.x series of X servers.
+ .
+ The XLibre server supports most modern graphics hardware from most vendors,
+ and supersedes all XFree86 X servers.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-dev
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 1102
+Provides: xserver-xorg-dev (= 2:25.0.0.12-1)
+Depends: libpixman-1-dev (>= 0.27.2), x11proto-dev (>= 2024.1), libxcvt-dev, libxfont-dev, libxkbfile-dev, libpciaccess-dev, mesa-common-dev
+Conflicts: xserver-xorg-dev
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-dev_25.0.0.12-1_amd64.deb
+Size: 164816
+MD5sum: e7e26758aec9b283d58e7e9d58d45fad
+SHA1: 1824df41f4569bc2f5572be4659bf87a34230fe0
+SHA256: 9f26369d441a3eecaf5b1f851c86b4764238f2f3123842f119bab0e4974128d8
+SHA512: ea5faf2e70aece8603c1a3bfc064be683ebba857a02a301556f4ed4cc027156bd55c4527a04b566eb9e5e3de751fdaac7d2adbce9e8a8abaedf900a23b8708dd
+Homepage: https://github.com/X11Libre
+Description: XLibre X server - development files
+ This package provides development files for the XLibre ('XLibre') X server.
+ This is not quite the same as the DDK (Driver Development Kit) from the
+ XFree86 4.x and X.Org 6.7, 6.8 and 6.9 series of servers; it provides
+ headers and a pkg-config file for drivers using autotools to build
+ against.
+ .
+ Unless you are developing or building a driver, you probably want
+ xserver-xlibre and/or xserver-xlibre-core instead.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-input-all
+Architecture: amd64
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 12
+Provides: xserver-xorg-input-all (= 1:7.8+4)
+Depends: xserver-xlibre-input-libinput
+Recommends: xserver-xlibre-input-wacom
+Conflicts: xserver-xorg-input-all
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-all_7.8+4_amd64.deb
+Size: 2972
+MD5sum: 43d611c8e88494e5319596199c3cdc44
+SHA1: 581a3d81b37902dc1648bbf9a60e716ef6385681
+SHA256: 87883ba0fc40c0565de76fe1ba79773b55bccecc66fcafdab1dde0f4450f6d89
+SHA512: 775f6e9bbd24735d813ff0408214a7266d8ccbb1bd96edd1d8f474176668b044cf4f5b12f9ce8bb4ec1669eb8f6d812161ec42c5fdcf97e15adce067bdaf3a89
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- input driver metapackage
+ This package depends on the full suite of input drivers for the XLibre X server
+ (XLibre).  It does not provide any drivers itself, and may be removed if you wish
+ to only have certain drivers installed.
+
+Package: xserver-xlibre-input-elographics-dbgsym
+Architecture: amd64
+Version: 1:1.4.4.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-elographics
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 41
+Depends: xserver-xlibre-input-elographics (= 1:1.4.4.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-elographics-dbgsym_1.4.4.2-1_amd64.deb
+Size: 27376
+MD5sum: 720403f110b5b4fa032bf44ef92a480f
+SHA1: 3800ea0d1546c397ea6dc7df57b8a58b9b41a540
+SHA256: c3cfbfc18b0118be45ecd57de5dff2ef68e09fa342b168c21eceb0f4632f5e02
+SHA512: b2118b6f76ec1e72275ef7bb56d1a46a075d84347795e20ac4636905443ecfbe5a9749fd5be40e383af92965808e7359e978ad2fd58f973c7db1ec40fa6cf86e
+Description: debug symbols for xserver-xlibre-input-elographics
+Build-Ids: 72408e5523d3fdc172a4450a23660d7a1f0f129d
+
+Package: xserver-xlibre-input-elographics
+Architecture: amd64
+Version: 1:1.4.4.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 43
+Provides: xlibre-driver-input, xserver-xorg-input-elographics (= 1:1.4.4.2-1)
+Depends: libc6 (>= 2.3), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-input-elographics
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-elographics_1.4.4.2-1_amd64.deb
+Size: 10184
+MD5sum: 8f37df65e09436adf5fe325a995c9d55
+SHA1: e071493d587a893de3c0def87fe1bd7ccd9574fb
+SHA256: 5774e1d79a5a99567fd99d600869f45918a12bf0b56caeb3f82c34b8c8264f27
+SHA512: 240da506158791f4a056163d9d5da4a670c679eee3d6f99304fce29fd232e78e058cb607c5f1b6a03b32967160bbf3f2a01a8a778e5eb32b8c4ce5263468f08f
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- ELOGraphics input driver
+ This package provides the driver for ELO Graphics touchscreens.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-input-elographics driver module.
+
+Package: xserver-xlibre-input-evdev-dbgsym
+Architecture: amd64
+Version: 1:2.11.0.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-evdev
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 102
+Depends: xserver-xlibre-input-evdev (= 1:2.11.0.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-evdev-dbgsym_2.11.0.2-1_amd64.deb
+Size: 84364
+MD5sum: 748a11acfe05984accc2395b948fa6a4
+SHA1: 87bb9898de9504b87f44af6f2d3fd63594aeff22
+SHA256: 83f85f1607e96337f19f47a72a969afd4b6505bb5d85bbe5655592522ddaf868
+SHA512: 4a0c47780ccd52454ae38be65899e5448e7a8a36a6dc058ce7d16687f87f2f36a33ea762abc5d6cbd9af4159abdfd6d51dd652404b3d189b8d1995b62f2a44bf
+Description: debug symbols for xserver-xlibre-input-evdev
+Build-Ids: e29992ca16a802f789d0b520ffb2105a465b46e8
+
+Package: xserver-xlibre-input-evdev
+Architecture: amd64
+Version: 1:2.11.0.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 102
+Provides: xlibre-driver-input, xserver-xorg-input-evdev (= 1:2.11.0.2-1)
+Depends: libc6 (>= 2.33), libeudev1 (>= 3.2.12), libevdev2 (>= 1.2.2+dfsg-1~), libmtdev1t64 (>= 1.1.0), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-input-evdev
+Breaks: xserver-xorg-core (<< 2:1.18.0-1)
+Replaces: xserver-xorg-core (<< 2:1.18.0-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-evdev_2.11.0.2-1_amd64.deb
+Size: 31296
+MD5sum: 558145a221e1896c34111236303f094e
+SHA1: b72fb212af0a19e9c2e479d94637f1e985fd992f
+SHA256: 434b382ec7b8659dcb9454f685f60089d8061940259b7830f18949a74cce4e9a
+SHA512: 4b39d553a81cc5443f78072e082570c0099fbc980a1b03afa65760de37c6bc7a46bee36c0647047269e7e19d3caafe754ec82b4d41a267a27dba0f69b985cd3d
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- evdev input driver
+ This package provides the driver for input devices using evdev, the Linux
+ kernel's event delivery mechanism.  This driver allows for multiple keyboards
+ and mice to be treated as separate input devices.
+ .
+ This package is built from the XLibre xf86-input-evdev driver module.
+
+Package: xserver-xlibre-input-libinput-dbgsym
+Architecture: amd64
+Version: 1.5.1.0-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-libinput
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 152
+Depends: xserver-xlibre-input-libinput (= 1.5.1.0-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-libinput-dbgsym_1.5.1.0-1_amd64.deb
+Size: 123192
+MD5sum: 57b7925e16923e7f26bd75236c5d2400
+SHA1: ba8aee6c6cfdd1e4c4cec83e21fdd6def1de110d
+SHA256: 03adcbbef0485fc8ecdcefc9aeee9bee6cbc8a4da6d990948c12da1eb5a3c5f5
+SHA512: d5945d426ef2c93c6896c053622380e511093c702c0cfdf089f656c099faa69f91b79d8e5103253789563444e055c2239a3af77b555e81cfb8f3909db7bfb41b
+Description: debug symbols for xserver-xlibre-input-libinput
+Build-Ids: e8f5dc87d5a1f8f3916e4709d8d12ad65e866318
+
+Package: xserver-xlibre-input-libinput
+Architecture: amd64
+Version: 1.5.1.0-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 123
+Provides: xlibre-driver-input, xserver-xorg-input-libinput (= 1.5.1.0-1)
+Depends: libc6 (>= 2.38), libinput10 (>= 1.26.0), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-input-libinput
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-libinput_1.5.1.0-1_amd64.deb
+Size: 40740
+MD5sum: 1622edccbb9da539f7db9f16798873e0
+SHA1: 58ca70f54903764c22493c4b5ee19720248c55de
+SHA256: 24795f313979727dc181a456a9929f88e1328b319fb778b8716ddfb7ef9eaa9d
+SHA512: 9693e06fd2b93f2287752e93d4ce1efc43f8b804cc1ddc875bfd7df345930f3f35b28dc371c2b37f5b6473732dc51854541aafa43e30d257273133c9ba08b192
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- libinput input driver
+ This package provides the driver for input devices using libinput library.
+ It can handle keyboards, mice and touchpads, and essentially replaces the
+ separate -evdev and -synaptics drivers.
+ .
+ This package is built from the XLibre xf86-input-libinput driver module.
+
+Package: xserver-xlibre-input-synaptics-dbgsym
+Architecture: amd64
+Version: 1.10.0.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-synaptics
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 197
+Depends: xserver-xlibre-input-synaptics (= 1.10.0.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-synaptics-dbgsym_1.10.0.2-1_amd64.deb
+Size: 150876
+MD5sum: b7171a247afdd1d2da85302a234cf31f
+SHA1: d5bf7e03965ec02b1c05f4688a112011af7eae3c
+SHA256: 07fe24208747dc463a28f94368733fc035aa259ba7bf862008ab14f2fdd43226
+SHA512: ad3371942bd14a63931401460aa68ca163064e73bd24a0266678b9999606f87d3957c6b24cbba97a4b1346da2705ef0c678176704ece5eb76cef5cd10251de95
+Description: debug symbols for xserver-xlibre-input-synaptics
+Build-Ids: 6af0edf49494a7e3d1b289dc2bfec6812a4459c2 b28f4581c0038620fe3a37b0070c3760a8ed5b69 e47a1e42fd83fb69993f9073d28b64c3f85058a5
+
+Package: xserver-xlibre-input-synaptics
+Architecture: amd64
+Version: 1.10.0.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 172
+Provides: xlibre-driver-input, xlibre-driver-synaptics, xserver-xorg-input-synaptics (= 1.10.0.2-1)
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.3), libx11-6, libxi6 (>= 2:1.2.0), libxtst6 (>= 2:1.2.5), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8)
+Suggests: gpointing-device-settings, touchfreeze
+Conflicts: xlibre-driver-synaptics, xserver-xorg-input-synaptics
+Replaces: xorg-driver-synaptics
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-synaptics_1.10.0.2-1_amd64.deb
+Size: 61768
+MD5sum: 2d6002b8e6b5a813d2ed1ef6e7711784
+SHA1: d789fd8290e14e1103c79bf9857ae2b534df2b11
+SHA256: 7c5ce072e1b6a31ecf4cf91dc80e72fe754b8e8583a752ff9c8b61a28b771aaf
+SHA512: 5ad9265353afcef366802211c4852e2ea72effc557adb86185f5ea81cc0b235dc9cc929e88107556b7fc9cff0e53edd907e1d043fcf483afa18914f63f668612
+Homepage: https://github.com/X11Libre
+Description: Synaptics TouchPad driver for XLibre server
+ This package provides an input driver for the XLibre X server to enable
+ advanced features of the Synaptics Touchpad including:
+ .
+  * Movement with adjustable, non-linear acceleration and speed
+  * Button events through short touching of the touchpad
+  * Double-Button events through double short touching of the touchpad
+  * Dragging through short touching and holding down the finger on the touchpad
+  * Middle and right button events on the upper and lower corner of the touchpad
+  * Vertical scrolling (button four and five events) through moving the finger
+    on the right side of the touchpad
+  * The up/down button sends button four/five events
+  * Horizontal scrolling (button six and seven events) through moving the finger
+    on the lower side of the touchpad
+  * The multi-buttons send button four/five events, and six/seven events for
+    horizontal scrolling
+  * Adjustable finger detection
+  * Multifinger taps: two finger for middle button and three finger for right
+    button events. (Needs hardware support. Not all models implement this
+    feature.)
+  * Run-time configuration using shared memory. This means you can change
+    parameter settings without restarting the X server (see synclient(1)).
+  * It also provides a daemon to disable touchpad while typing at the keyboard
+    and thus avoid unwanted mouse movements (see syndaemon(1)).
+
+Package: xserver-xlibre-input-vmmouse-dbgsym
+Architecture: amd64
+Version: 1:13.2.0.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-vmmouse
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 63
+Depends: xserver-xlibre-input-vmmouse (= 1:13.2.0.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-vmmouse-dbgsym_13.2.0.2-1_amd64.deb
+Size: 38192
+MD5sum: 505061e4887d54fbd81818883532d67d
+SHA1: 6cf647e2ac3068fa7b0e6c05528156ebe72cd578
+SHA256: cf18649ef8b101b18fc26b3a73b919313cfa9a3c443c8799baafbf797770826c
+SHA512: f3a8809704ef56bc9204815e0dfe35948881a080fda9e064deca9bfc2871b997ffc3af3ddd2abd473e61d3ed9a479d0398f95edcf83ee885569437e29178cd98
+Description: debug symbols for xserver-xlibre-input-vmmouse
+Build-Ids: 4499c084a33ea588ce61cd4e384faf20ba3a8bdc cb780827405c27f354ac5c1ea7993a851420a9a6
+
+Package: xserver-xlibre-input-vmmouse
+Architecture: amd64
+Version: 1:13.2.0.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 70
+Provides: xlibre-driver-input, xserver-xorg-input-vmmouse (= 1:13.2.0.2-1)
+Depends: libc6 (>= 2.34), libeudev1 (>= 3.2.12), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8), udev
+Conflicts: xserver-xorg-input-vmmouse
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-vmmouse_13.2.0.2-1_amd64.deb
+Size: 13248
+MD5sum: a3609c9be31aee1b8d61eb98687980e3
+SHA1: 8ade4e1c65b8f75c64ae9fc1cb3cd258fdcc1547
+SHA256: 17e73a9b57d4328bff6097a90fc76e2332603165ce31506bb047fb92e2649530
+SHA512: 2265fe5770c2387be7a4649b4239d11dd8a1e376b173409c232f13b1fdb1b9603c6319943fbb6e4872691f5e211dd5e8953074f01f8dffbe0e68dd20b0fc3cdb
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- VMMouse input driver to use with VMWare
+ This package provides the driver for the X11 vmmouse input device.
+ .
+ The VMMouse driver enables support for the special VMMouse protocol
+ that is provided by VMware virtual machines to give absolute pointer
+ positioning.
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-input-vmmouse driver module.
+
+Package: xserver-xlibre-input-void-dbgsym
+Architecture: amd64
+Version: 1:1.4.2.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-void
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 32
+Depends: xserver-xlibre-input-void (= 1:1.4.2.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-void-dbgsym_1.4.2.2-1_amd64.deb
+Size: 19768
+MD5sum: 1432527898ffcb81c32caad676e828c1
+SHA1: 755943c5f6a7980db0b4eeaa8b47babdd73e489a
+SHA256: 802269a0f0f125c9808f42af16a07ffebb5b3692eadefb2c5bb8aa7a9bf88229
+SHA512: 2ee76af017fe5c30436184efcd21b449f191087d094e8ea89241b104c51f092972cf01065a2fbea8bfa6739f2ef760f0546b484dbd75a1ad4de66e3ee0af2539
+Description: debug symbols for xserver-xlibre-input-void
+Build-Ids: 28b07153598077dece1ee8ea15feb62feb173490
+
+Package: xserver-xlibre-input-void
+Architecture: amd64
+Version: 1:1.4.2.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 36
+Provides: xlibre-driver-input, xserver-xorg-input-void (= 1:1.4.2.2-1)
+Depends: libc6 (>= 2.4), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-input-void
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-void_1.4.2.2-1_amd64.deb
+Size: 5900
+MD5sum: 13c5028d19a2598d2934510fb36df975
+SHA1: 8d94d0242eb4fa5c35b1e09cfa1c10a88c514d94
+SHA256: 8a3460faa844303c768f89d895afa4f68b093ad9855f810f280617a284ea053e
+SHA512: e7eba3a6ad26986d696ce81a21859497b9f3184ecd6b98bf65324f02f79ddf1e6938984ff266dac066b49d9cbab6190044a04b73cbdf93a8e3a03aa352ecf6d8
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- void input driver
+ This package provides the void input driver, which never actually registers
+ any input events -- it is, as such, a 'fake' driver.
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-input-void driver module.
+
+Package: xserver-xlibre-input-wacom-dbgsym
+Architecture: amd64
+Version: 1.2.3.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-input-wacom
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 312
+Depends: xserver-xlibre-input-wacom (= 1.2.3.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-wacom-dbgsym_1.2.3.2-1_amd64.deb
+Size: 238156
+MD5sum: b2d7be8bb0dee9a8a09e22d8c73fe4f0
+SHA1: fb96e48e7742cc4cab6de82460b6c2134ebf95c0
+SHA256: cfb5812c8be297f02df93a731521fe0d7b4aa8daa95a86d430b21fded737c540
+SHA512: 1695056d54649ce4f3dd526dc91870703dc101f6a3daeeeeca1908ad344a5baa585746f347373af03a0d44684a3293f67ca4a9252a3955c9bae2e9b55b19f673
+Description: debug symbols for xserver-xlibre-input-wacom
+Build-Ids: 076d8485a42536b91d05e5cbeaab27a7784b9891 5724271e32f046ade17dd7f269aa0e57ab0942ad 6a6b14f1049fcf613192cc3f4dbdf4e040dcc2fc a4482998da86e2c6702f9eac0e17bed022c1dd5b
+
+Package: xserver-xlibre-input-wacom
+Architecture: amd64
+Version: 1.2.3.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 313
+Provides: xlibre-driver-input, xserver-xorg-input-wacom (= 1.2.3.2-1)
+Depends: libc6 (>= 2.38), libeudev1 (>= 3.2.12), libx11-6, libxi6 (>= 2:1.2.0), libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), xorg-input-abi-26, xserver-xlibre-core (>= 25.0.0.8)
+Suggests: xinput
+Conflicts: wacom-tools (<< 0.10.0), xserver-xorg-input-wacom
+Replaces: wacom-tools (<< 0.10.0)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-input-wacom_1.2.3.2-1_amd64.deb
+Size: 92844
+MD5sum: 5ac01cc7cb43e1f50f15ec73325ba74b
+SHA1: 3f31fe2ad53282e262f92672727e902cb00dc0a3
+SHA256: 567fd3e5c51bff67a013af655aeff08423f7bac9816eed076b06d3da327395bb
+SHA512: 433cb98814a3f80e7c56a89d47ab46295b757132e6972c8fb30eaae7f9b805e8fe37cd457c17ee281ea4bc25a0d55ed5e6af5de08859372e8657cc7e0c0d2e8b
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- Wacom input driver
+ This package provides the XLibre driver for Wacom tablet devices.
+
+Package: xserver-xlibre-legacy-dbgsym
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 27
+Depends: xserver-xlibre-legacy (= 2:25.0.0.12-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-legacy-dbgsym_25.0.0.12-1_amd64.deb
+Size: 9120
+MD5sum: d2a06905fafeb9e460317dbe5b66f252
+SHA1: c73fe7742635b2effdcd936a705b6832720eb083
+SHA256: e4756ec7a7edd2cee2018fdceac5796c88332496cb78b72bd613922073fb52f3
+SHA512: 5a57c23cde36f71a60ff04326714b57c204c97f28caa652cc9b936bf9b78a395cb02f87479c1d317fa56cb6ab08e55cecaa8d3be41dfebf3f0f989ac3abf3a38
+Description: debug symbols for xserver-xlibre-legacy
+Build-Ids: c88d0f5fa171915747e309db0d4627121ee9dccc
+
+Package: xserver-xlibre-legacy
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 174
+Provides: xserver-xorg-legacy (= 2:25.0.0.12-1)
+Depends: xserver-xlibre-common (>= 2:25.0.0.12-1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0
+Conflicts: xserver-xorg-legacy
+Breaks: x11-common (<< 1:7.7+10~), xserver-xorg-core (<< 2:1.17.2-3~)
+Replaces: x11-common (<< 1:7.7+10~), xserver-xorg-core (<< 2:1.17.2-3~)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-legacy_25.0.0.12-1_amd64.deb
+Size: 31404
+MD5sum: ad075826c97e67a7312401922bf7413b
+SHA1: afbd784dd10e459ea116e5b1a754da40c5ad8ca7
+SHA256: 77f767277b1443e6737c682343618227db1d43f4211bca5ea4825408ea94adb7
+SHA512: 3b6ca1f1628b6ef04e8617af4f40f1c30f0cc33df94d39965f965c0c75d6db809d468d59ac9f3b37a349177966f52df425de9f2968ab314b2b67917573ad30ff
+Homepage: https://github.com/X11Libre
+Description: setuid root XLibre server wrapper
+ This package provides a wrapper for the XLibre X server, which is
+ necessary for legacy drivers and non-Linux kernels.
+
+Package: xserver-xlibre-video-all
+Architecture: amd64
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 12
+Provides: xserver-xorg-video-all (= 1:7.8+4)
+Depends: xserver-xlibre-video-amdgpu, xserver-xlibre-video-ati, xserver-xlibre-video-fbdev, xserver-xlibre-video-nouveau, xserver-xlibre-video-vesa, xserver-xlibre-video-vmware
+Recommends: xserver-xlibre-video-intel, xserver-xlibre-video-qxl
+Conflicts: xserver-xorg-driver-all, xserver-xorg-video-all
+Replaces: xserver-xorg-driver-all
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-all_7.8+4_amd64.deb
+Size: 3028
+MD5sum: 190a8fe49ce1cad3a74aee56607e3ce1
+SHA1: 5ff4560a9cfc2e0c4590943ba29395e0835a8cda
+SHA256: cced7e362cc2958946ed585dd87564f8d0b131c2a4bb7b8df135fd2ab6e5e246
+SHA512: 0661fc48b898cfe4e118807eb97a099f0b44301bbd5aec8d3b3ee576c673fccf3ba1420e03339a7eac403ab43fcb74eb0e65c95536f3a6346d50e02b25cfb7a1
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- output driver metapackage
+ This package depends on the full suite of output drivers for the XLibre X server
+ (XLibre).  It does not provide any drivers itself, and may be removed if you wish
+ to only have certain drivers installed.
+
+Package: xserver-xlibre-video-amdgpu-dbgsym
+Architecture: amd64
+Version: 23.0.0.5-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-amdgpu
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 498
+Depends: xserver-xlibre-video-amdgpu (= 23.0.0.5-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-amdgpu-dbgsym_23.0.0.5-1_amd64.deb
+Size: 468872
+MD5sum: 6777e5aafa555025e38a4b9585fb058c
+SHA1: 49d784d43223f52632c90e0bfcd84d4ee7efb805
+SHA256: 165707dd8312aaa5ae30c6bfe7fb5531f613f17ffe2daa266a839ffc83de8ac8
+SHA512: 43610f9b7b1cd4eca93c106c0b0ba0ef5a49fdd59c493709fe025aa2dc73f483741875b5ae6b886a64f06cf4970e1db9cf07da329f2c411e5a73b69033ea9b06
+Description: debug symbols for xserver-xlibre-video-amdgpu
+Build-Ids: 7f3fad5ddbc86bdb285d55334b475c02fa5e4ad1
+
+Package: xserver-xlibre-video-amdgpu
+Architecture: amd64
+Version: 23.0.0.5-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 183
+Provides: xlibre-driver-video, xserver-xorg-video-amdgpu (= 23.0.0.5-1)
+Depends: libc6 (>= 2.17), libdrm-amdgpu1 (>= 2.4.89), libeudev1 (>= 3.2.12), libgbm1 (>= 8.1~0), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Suggests: firmware-amd-graphics
+Conflicts: xserver-xorg-video-amdgpu
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-amdgpu_23.0.0.5-1_amd64.deb
+Size: 66092
+MD5sum: 143d484cdb176d628f17c4da06afc948
+SHA1: a1b76d8d1eb465393058eb65f5b669d7936d1fda
+SHA256: d9c94e342e2389cd9efe761cb68ee8e7b186dac3f1b73a912154610d3e33a8a6
+SHA512: 4b99ddeae351dff2992d0f863390a51addca280dbb88c32b8740dba4f7a54cb3024a1c5307ee266aa1c0c31de8ba831a4069d232f35c9870676a205518a7aed5
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- AMDGPU display driver
+ This package provides the 'amdgpu' driver for the AMD Radeon cards. The
+ following chip families should be supported: Bonaire, Hawaii, Kaveri, Kabini
+ Mullins, Iceland, Tonga, Carrizo, Fiji, Stoney.
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-amdgpu driver module.
+
+Package: xserver-xlibre-video-ati-dbgsym
+Architecture: amd64
+Version: 1:22.0.0.3-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-ati
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 23
+Depends: xserver-xlibre-video-ati (= 1:22.0.0.3-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-ati-dbgsym_22.0.0.3-1_amd64.deb
+Size: 10240
+MD5sum: b5d92ea02aaf5a82449d8f0107a450bb
+SHA1: 46749831e44a29ce16943ecc66c3e332707f2719
+SHA256: 5ff425eb98d470d4f1d42ef75991873c4b95a1fb951594fab39bcf7578f0c783
+SHA512: 89b4abeb661899c3ba2142b12657dee69cb7dbe3da102a9b00d2db71db922989e5ce47c445c0fece6d0cfa838180d576c6c6505e007f2c768e517c4afdd12472
+Description: debug symbols for xserver-xlibre-video-ati
+Build-Ids: 0eef3f1ef1c29fb546f9063821dcdab8b50f5276
+
+Package: xserver-xlibre-video-ati
+Architecture: amd64
+Version: 1:22.0.0.3-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 38
+Provides: xlibre-driver-video, xserver-xorg-video-ati (= 1:22.0.0.3-1)
+Depends: libc6 (>= 2.4), libpciaccess0, xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8), xserver-xlibre-video-radeon
+Suggests: xserver-xorg-video-r128, xserver-xorg-video-mach64
+Conflicts: xserver-xorg-video-ati
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-ati_22.0.0.3-1_amd64.deb
+Size: 6852
+MD5sum: 2ec549db8890a4411b151011d6d647df
+SHA1: c27305f0efdf4e7f1bc752c56153640a9273ed66
+SHA256: a4b0b75aa3d705cfd391847e5a6a1d582417a413088a92a077ceceb527983bc8
+SHA512: 2c0fd31e51d31bdb06fe476e2e1118ba27ff4d4c1455098c738cce30e9a6a2f9e3aa84f3d9dbcd4e9fb9c57bbd1337f9a9ad0f553434821672343ad154f346aa
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- AMD/ATI display driver wrapper
+ This package provides the 'ati' driver for the AMD/ATI Mach64, Rage128,
+ Radeon, FireGL, FireMV, FirePro and FireStream series. This driver is
+ actually a wrapper that loads one of the 'mach64', 'r128' or 'radeon'
+ sub-drivers depending on the hardware.
+ These sub-drivers are brought through package dependencies.
+ .
+ Users of Rage, Mach, or Radeon boards may remove this package only if
+ they use Driver "r128", "mach64", or "radeon" in /etc/X11/xlibre.conf
+ instead of relying on autodetection.
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-ati driver module.
+
+Package: xserver-xlibre-video-dummy-dbgsym
+Architecture: amd64
+Version: 1:0.4.1.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-dummy
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 60
+Depends: xserver-xlibre-video-dummy (= 1:0.4.1.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-dummy-dbgsym_0.4.1.2-1_amd64.deb
+Size: 43808
+MD5sum: 13556883dad853f86e0260fafaf01332
+SHA1: 44214c5291c594055acfb3a167c573d06b2845e9
+SHA256: 282896274e662de4bcee3502133ea4dc8dc5b3361055396f67842f20cffae43e
+SHA512: 429c31a3b949f4ba843be59ad8c5b639f9deb92d533d44ba42b053bb68e51ded550cd025bfcf0a16144d9e6d755756a28fdea6a49917cc193f543163bfab0bd9
+Description: debug symbols for xserver-xlibre-video-dummy
+Build-Ids: 2a743a2235db59584e585ca1e4a826c453893fb2
+
+Package: xserver-xlibre-video-dummy
+Architecture: amd64
+Version: 1:0.4.1.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 39
+Provides: xlibre-driver-video, xserver-xorg-video-dummy (= 1:0.4.1.2-1)
+Depends: libc6 (>= 2.4), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-dummy
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-dummy_0.4.1.2-1_amd64.deb
+Size: 9520
+MD5sum: ae36af28e847d1333c9bbe67e0e579af
+SHA1: 02282b443168bb0abbf036bc72c7b66653632c20
+SHA256: b702cffca18e683ff761ae8547696a49e06829f68addc4548487de8343bf30bd
+SHA512: 51147c9f37573f53bff35fedb74bf726636fc428037981ed2c8e422f43e4621137ed4bd54de7704d507bd006ccb9c8036e247b3415df5bb51594f9251a94c415
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- dummy display driver
+ This package provides a 'dummy' display driver, which does not actually
+ display anything.
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-dummy driver module.
+
+Package: xserver-xlibre-video-fbdev-dbgsym
+Architecture: amd64
+Version: 1:0.5.1.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-fbdev
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 50
+Depends: xserver-xlibre-video-fbdev (= 1:0.5.1.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-fbdev-dbgsym_0.5.1.2-1_amd64.deb
+Size: 35240
+MD5sum: 8aa47c17a3db9395072d482263518cb5
+SHA1: 3edef2f862f38dc327e391662be9c3c8b2414295
+SHA256: 47b246626e0d2d3fbc533e1aaea923081b9b1fa6c17f11f3240d9a6334cd00cf
+SHA512: f2b13f257a2ab2ec28b9ade5924ac8190dd7be92e4a0f39d092295db1e3b173ea2def6597b36b8ff8086979c41434e702ba1ab7e19e8923aab11a1e47852c874
+Description: debug symbols for xserver-xlibre-video-fbdev
+Build-Ids: 6e8ddf2cf68549b362c107583b83c8837ffa7849
+
+Package: xserver-xlibre-video-fbdev
+Architecture: amd64
+Version: 1:0.5.1.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 47
+Provides: xlibre-driver-video, xserver-xorg-video-fbdev (= 1:0.5.1.2-1)
+Depends: libc6 (>= 2.4), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-fbdev
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-fbdev_0.5.1.2-1_amd64.deb
+Size: 11468
+MD5sum: bfab176410b2b6e37aec9f35009ab339
+SHA1: cea0e89ab46d12de30c5ad001a764a61d4587de1
+SHA256: bce4550f11541bac365c0b9932ec06603fd3a1ebde6bdd55fe3f0813ea081ca8
+SHA512: 7bebcdacc5cb74257cab5863cd4d2e65a897ed7af588f77dd320829c58c885e14b0632623c5dc9c9a7d6e8b26ac7b29edd21ed3a783e5d1ae489034e980d47d7
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- fbdev display driver
+ This package provides the driver for the Linux framebuffer device (aka
+ 'fbdev').
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-fbdev driver module.
+
+Package: xserver-xlibre-video-intel-dbgsym
+Architecture: amd64
+Version: 2:3.0.0.4-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-intel
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 2930
+Depends: xserver-xlibre-video-intel (= 2:3.0.0.4-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-intel-dbgsym_3.0.0.4-1_amd64.deb
+Size: 2820924
+MD5sum: fbcdd5806dfc1f433821ad8817755d00
+SHA1: 0ff44e2642354f5b59954e3dd7603ec467463c50
+SHA256: 4a4e0a23d74af49b7a35dbac3d7dbfa5d5a4b09a8e63a1b2fa8cd50348a5109b
+SHA512: 6379bc28036e28c0725703e64dbd54ece9217b63f10b08d1ebc5b966d0603c977b60b1f9c101c30f0d4a7239a3aea8c39e2d0ef0f1dd167d30bbb6c3360b5a50
+Description: debug symbols for xserver-xlibre-video-intel
+Build-Ids: 0c95a513beff2faf90454d564fc4a131728b99bd 1f16a6f80acf580dbe600c18fa3d5b8efa3d68f2 5a0557dd1330e31b03b3b0f149e5add715563ab2 8187b47042df6de76be0fc6c80f7e91324c54560
+
+Package: xserver-xlibre-video-intel
+Architecture: amd64
+Version: 2:3.0.0.4-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 3116
+Provides: xlibre-driver-video, xserver-xorg-video-intel (= 2:3.0.0.4-1)
+Depends: libc6 (>= 2.34), libdrm-intel1 (>= 2.4.38), libdrm2 (>= 2.4.62), libeudev1 (>= 3.2.12), libpixman-1-0 (>= 0.30.0), libx11-6, libx11-xcb1, libxcb-dri2-0, libxcb-util1 (>= 0.4.0), libxcb1, libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.99.2), libxrender1 (>= 1:0.9.12), libxss1, libxtst6 (>= 2:1.2.5), libxvmc1 (>= 2:1.0.12), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-intel
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-intel_3.0.0.4-1_amd64.deb
+Size: 1606860
+MD5sum: d88d9c17de177fc61d734525122b222b
+SHA1: c800892fbfa8c91af079c3f065d341387b2e4bf5
+SHA256: 7f1a8fe74abf1387e659242f91884554842dc06d1c55e8ac0f8b92e4f723590e
+SHA512: ce22ef5ac23f77adf2b5e9e7d65fbed044133f8c42ae27b7345b1e5812106d9ddd1ea7489697b4292ba3020ef7536357d91122ce742f54451cd7a4f507d2dde5
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- Intel i8xx, i9xx display driver
+ This package provides the driver for the Intel i8xx and i9xx family
+ of chipsets, including i810, i815, i830, i845, i855, i865, i915, i945
+ and i965 series chips.
+ .
+ This package also provides XvMC (XVideo Motion Compensation) drivers
+ for i810/i815 and i9xx and newer chipsets.
+ .
+ This package is built from the XLibre xf86-video-intel driver module.
+ .
+ The use of this driver is discouraged if your GPU is new enough (ca.
+ 2007 and newer). You can try uninstalling this driver and let the
+ server use its built-in modesetting driver instead.
+
+Package: xserver-xlibre-video-nouveau-dbgsym
+Architecture: amd64
+Version: 1:1.0.18.3-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-nouveau
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 499
+Depends: xserver-xlibre-video-nouveau (= 1:1.0.18.3-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-nouveau-dbgsym_1.0.18.3-1_amd64.deb
+Size: 474636
+MD5sum: 1d1bd0a507a0313c4d4069a7ba9a9585
+SHA1: b619adac0a15ef016f6134922766c162d09578a7
+SHA256: 184d72585011a17ef81c11663b6f9d9a759dd719b5047cf1a0b32db04a6a1aed
+SHA512: 227b42ae501fe1a53167d4a571e193cb71dbdf28cb3239f33bfbf28e2cd95bedd0042ddd92439af3a5efd7ee243b54463021676cf58b0f4c040a7a76e2f3fe2d
+Description: debug symbols for xserver-xlibre-video-nouveau
+Build-Ids: e7510d099eda693a8b0afa023a812ec2ec41f296
+
+Package: xserver-xlibre-video-nouveau
+Architecture: amd64
+Version: 1:1.0.18.3-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 250
+Provides: xlibre-driver-video, xserver-xorg-video-nouveau (= 1:1.0.18.3-1)
+Depends: libc6 (>= 2.33), libdrm-nouveau2 (>= 2.4.38), libdrm2 (>= 2.4.61), libeudev1 (>= 3.2.12), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Recommends: libgl1-mesa-dri
+Suggests: firmware-misc-nonfree
+Conflicts: xserver-xorg-video-nouveau
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-nouveau_1.0.18.3-1_amd64.deb
+Size: 88512
+MD5sum: 26a524d217968a7a36927f8a8b808a87
+SHA1: bfff42af355e005574d1a179a2a79197b0b7bc09
+SHA256: 5ea48e7425f1f044a5e37e2f50630d63e303200d4407440e95868a43da93dcfb
+SHA512: 7b2a68ec77d99b0f9044c89497f003b97e724cb14d5447a581db19bac77ae341bbef0f0c3140b9ff9dd74e680f73ff197f5c19f477c0dc41cb3ab7fbc2520e93
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- Nouveau display driver
+ This driver for the XLibre X server (see xserver-xlibre for a further description)
+ provides support for NVIDIA Riva, TNT, GeForce, and Quadro cards.
+ .
+ This package provides 2D support including EXA acceleration, Xv and
+ RandR.  3D functionality is provided by the libgl1-mesa-dri package.
+ .
+ This package is built from the XLibre xf86-video-nouveau driver.
+
+Package: xserver-xlibre-video-qxl-dbgsym
+Architecture: amd64
+Version: 0.1.6.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-qxl
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 357
+Depends: xserver-xlibre-video-qxl (= 0.1.6.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-qxl-dbgsym_0.1.6.2-1_amd64.deb
+Size: 322324
+MD5sum: 32dfbb218042f5720662d15c0331ab09
+SHA1: 7fd30bf673403785659ce2d9efd202cf360fbffc
+SHA256: 861a145261bc2618177f22a72b8a8bddb6893f76445542c2fbe2d58d758b79cc
+SHA512: 497e0c24ffc687d503e480ce92e0835e8b2e6ce7c1659bb40a8feff2b4b8a5eb73faf519fb340518283fe5eb9d4d88f37b80a78c2d3e7ee5c5e2e27a3bfb6090
+Description: debug symbols for xserver-xlibre-video-qxl
+Build-Ids: 80df5f20d05b9ade458fe7bdad61716fc5ec2ffe
+
+Package: xserver-xlibre-video-qxl
+Architecture: amd64
+Version: 0.1.6.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 216
+Provides: xlibre-driver-video, xserver-xorg-video-qxl (= 0.1.6.2-1)
+Depends: libc6 (>= 2.38), libeudev1 (>= 3.2.12), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-qxl
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-qxl_0.1.6.2-1_amd64.deb
+Size: 83012
+MD5sum: 76297c3b272d07f404cfc51243f20cd7
+SHA1: 2a0fec0045de77ddb0f2d74a9a7cc3f3375b78a3
+SHA256: 0d0d7dc166ba97a7e951d84a37fd8cfdea1454deac362d9ab5ea26d97a1fd4fc
+SHA512: f86738ce07ed93cb75d4da88e932a9d1e7926201d85f5c9b7ae7acabae60ae51b239d51798f60ce3f12c49f7e7cfd9b0a96b905e82b396b76eab8bc200532078
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- QXL display driver
+ This package provides the driver for QXL video device, i.e. if Linux is
+ running inside a RedHat Enterprise Virtualization (RHEV) environment, or
+ other SPICE-compatible KVM/Qemu emulator.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-qxl driver module.
+
+Package: xserver-xlibre-video-radeon-dbgsym
+Architecture: amd64
+Version: 1:22.0.0.3-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-ati
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 769
+Depends: xserver-xlibre-video-radeon (= 1:22.0.0.3-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-radeon-dbgsym_22.0.0.3-1_amd64.deb
+Size: 730140
+MD5sum: e2d6d5a49682eb73be49dd75edd07dc2
+SHA1: bb6e0d27aaaeaaee0cf5a9ee25c83421dc739bff
+SHA256: 89a222133326297a07e7b6937f68f0cdf24072d2945ed840c0177dcc585c8625
+SHA512: e5c13edb31f2bfe6a8e89ee6acd9967b0c917e8262db1fbc11823908a58c72499ab0488ab95a800531e64bb3608172b381d74762b5f7c94e05f9b76ccf504048
+Description: debug symbols for xserver-xlibre-video-radeon
+Build-Ids: 06719711e2b717c5e4980c50c4efe67803a5caa5
+
+Package: xserver-xlibre-video-radeon
+Architecture: amd64
+Version: 1:22.0.0.3-1
+Priority: optional
+Section: x11
+Source: xserver-xlibre-video-ati
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 525
+Provides: xserver-xorg-video-radeon (= 1:22.0.0.3-1)
+Depends: libc6 (>= 2.17), libdrm-radeon1 (>= 2.4.89), libeudev1 (>= 3.2.12), libgbm1 (>= 8.1~0)
+Suggests: firmware-amd-graphics
+Conflicts: xserver-xorg-video-radeon
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-radeon_22.0.0.3-1_amd64.deb
+Size: 148792
+MD5sum: cc1f9055aacf4f6aea897ff2a02cd1b1
+SHA1: f42831f51db685585a47c5ad072664a1f3426d43
+SHA256: 3fcd3f43706711b6f0f387041e0940212d3b29d109a1d3cc34fb307f42a92484
+SHA512: 6caa0c8094f8791fef0595feb3cfac9d9567dc6f84df94ed51fad274fec3d905dceb7a1e7f398571d2dd38d96129920267863505c31ef4085d1982274d5d61bc
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- AMD/ATI Radeon display driver
+ This package provides the 'radeon' driver for the AMD/ATI cards. The
+ following chips should be supported: R100, RV100, RS100, RV200, RS200,
+ RS250, R200, RV250, RV280, RS300, RS350, RS400/RS480, R300, R350, R360,
+ RV350, RV360, RV370, RV380, RV410, R420, R423/R430, R480/R481,
+ RV505/RV515/RV516/RV550, R520, RV530/RV560, RV570/R580,
+ RS600/RS690/RS740, R600, RV610/RV630, RV620/RV635, RV670, RS780/RS880,
+ RV710/RV730, RV740/RV770/RV790, CEDAR, REDWOOD, JUNIPER, CYPRESS,
+ HEMLOCK, PALM, SUMO/SUMO2, BARTS, TURKS, CAICOS, CAYMAN, ARUBA, TAHITI,
+ PITCAIRN, VERDE, OLAND, HAINAN, BONAIRE, KABINI, MULLINS, KAVERI, HAWAII.
+ .
+ More information about XLibre can be found at:
+ <URL:https://www.github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-ati driver module.
+
+Package: xserver-xlibre-video-sisusb-dbgsym
+Architecture: amd64
+Version: 1:0.9.7.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-sisusb
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 246
+Depends: xserver-xlibre-video-sisusb (= 1:0.9.7.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-sisusb-dbgsym_0.9.7.2-1_amd64.deb
+Size: 223692
+MD5sum: c1cb68c7623f4a727fcd0fc4782a1bcc
+SHA1: 2c366c0b8a74ebcffa631b21ec50e5056ff99a22
+SHA256: 6372d03eb174368505e22da6ac7a4492a5e3196223161d18cb2cf07b70b6baa8
+SHA512: 62a8bce842ab87160a93f37f9442be19c9f26ce75317f194e70a30b5016628f150e495866c7768476652edd56946cb9fe369288323f177ecfc610283b7e6d2c5
+Description: debug symbols for xserver-xlibre-video-sisusb
+Build-Ids: 2602c62ce967432e489d0cc3d6ba4ceeb7560580
+
+Package: xserver-xlibre-video-sisusb
+Architecture: amd64
+Version: 1:0.9.7.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 104
+Provides: xlibre-driver-video, xserver-xorg-video-sisusb (= 1:0.9.7.2-1)
+Depends: libc6 (>= 2.14), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-sisusb
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-sisusb_0.9.7.2-1_amd64.deb
+Size: 37528
+MD5sum: 337b9efeac322d80e2ef802d91aed626
+SHA1: 67056257f169b6d252103b115566cb1efe1ce0f3
+SHA256: e13fbc9b6c025551959ac761364b8a78cfa2a92c3117b05eef0359ea217843c4
+SHA512: 6769c56b3cd2b7791620a185e2c041280e316068876aea693f5cdd2ebbc0bb5af3dbcb23dfe4fbbe77482d7f7de4d4aed37694b41ee0783b9fed29deda199175
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- SiS USB display driver
+ This package provides the driver for SiS USB-attached video devices.
+ .
+ This package is built from the XLibre xf86-video-sisusb driver module.
+
+Package: xserver-xlibre-video-vesa-dbgsym
+Architecture: amd64
+Version: 1:2.6.0.3-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-vesa
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 68
+Depends: xserver-xlibre-video-vesa (= 1:2.6.0.3-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-vesa-dbgsym_2.6.0.3-1_amd64.deb
+Size: 53548
+MD5sum: 49a56f1e91c41ce7a0983bee7fe9d6b1
+SHA1: a45ca699fbe4e8c274cc01a94751f5528b139f4c
+SHA256: bdab08420dea2aa5b63ed3ca62f1fe09a98951be8d42c29caf40a6427257f2a7
+SHA512: 9c6e942069dd460e2cdac71ea55f2ebaf02f15c4541b48aab984c4ff73c516346b74d627e704614b3068413ed62e32299e8c8f673616c5019698942fd4c8b4a4
+Description: debug symbols for xserver-xlibre-video-vesa
+Build-Ids: c5731ea7ea5ca3c2463a980d92050d1135cdf9f4
+
+Package: xserver-xlibre-video-vesa
+Architecture: amd64
+Version: 1:2.6.0.3-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 51
+Provides: xlibre-driver-video, xserver-xorg-video-vesa (= 1:2.6.0.3-1)
+Depends: libc6 (>= 2.14), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-vesa
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-vesa_2.6.0.3-1_amd64.deb
+Size: 14476
+MD5sum: 414e515c20880cd78781e48b136581c4
+SHA1: 7d04e5014c5dee07378fcab20af2a0bfc0eb9752
+SHA256: 19e1e64d21e309f8f741c55278dcab3219dfdf02adabc4726c54d20126d535cb
+SHA512: 54de3ee0f735e704e14b6df41cdaabb45932d70bd8d4822c9165e658a8637660fb24e4066b901682acb6d86ba0a52a45378374fea34745de4970f8969eae5fb2
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- VESA display driver
+ This driver for the XLibre X server (see xserver-xlibre for a further description)
+ uses the standard VESA interface provided on all video cards, but runs
+ unaccelerated.  This driver is not recommended for use unless you have a
+ problem with the normal driver for your card, because it will perform very
+ badly.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-vesa driver module.
+
+Package: xserver-xlibre-video-vmware-dbgsym
+Architecture: amd64
+Version: 1:13.4.0.3-2
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-vmware
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 422
+Depends: xserver-xlibre-video-vmware (= 1:13.4.0.3-2)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-vmware-dbgsym_13.4.0.3-2_amd64.deb
+Size: 374740
+MD5sum: b379198f7fbf2bdb274476ee914d5d08
+SHA1: c382f8b9f8fc40cba16fb31d4be70079b5b701b5
+SHA256: ee84232ee4bbce4c699e679586a3940b7394472044bc1ac74aa92d748d6e7baf
+SHA512: 9c800c9274662398cf75eda855ab1830930a69eb2651031d8dbf8a4abfbbd6dd56cb7ca0e953f21ffcc5743759b12aede97c355d572f0b576c85b250600c40bc
+Description: debug symbols for xserver-xlibre-video-vmware
+Build-Ids: a497ed4897fd31a14e9366e6257fa398cf942ed6 cc0ddc7f11196c485f6e9d83e31d3c3e34d83393
+
+Package: xserver-xlibre-video-vmware
+Architecture: amd64
+Version: 1:13.4.0.3-2
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 220
+Provides: xlibre-driver-video, xserver-xorg-video-vmware (= 1:13.4.0.3-2)
+Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.74), libeudev1 (>= 3.2.12), libx11-6 (>= 2:1.4.99.1), libxatracker2 (>= 11.1.0~), libxext6, xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-vmware
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-vmware_13.4.0.3-2_amd64.deb
+Size: 75316
+MD5sum: 9bb56dde5b80cdb2ec46babfa797e132
+SHA1: 8629b86dee78cf548bebda3c2b9784b5ae4aec53
+SHA256: b964a6c8d801fdb13f565c8da4c859b7ea613644dbc482287c8a6b423af429c0
+SHA512: d32dd3ca2046e794a7a3801c82f2c0b07db3734ee53c2f122f1f66d9f091c98e88b2e1db0f7a2bb88232063388a9ecf6669138a3b6d00d71eba53f01369e8ac8
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- VMware display driver
+ This package provides the driver for VMware client sessions, i.e. if Linux
+ is running inside a VMware session.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-vmware driver module.
+
+Package: xserver-xlibre-video-voodoo-dbgsym
+Architecture: amd64
+Version: 1:1.2.6.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-voodoo
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 86
+Depends: xserver-xlibre-video-voodoo (= 1:1.2.6.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-voodoo-dbgsym_1.2.6.2-1_amd64.deb
+Size: 70136
+MD5sum: 9b068c7b8ffc9e7df4d11c315d5f1057
+SHA1: bcdad83d5e3a258059a466611e1eee489cff7498
+SHA256: 30f21d2ea186b84a05237bdc1a0be4979c7f6c4d4e20033cdd4856bf52594051
+SHA512: 579803cea0356a7fcc0a0163cfe7c4cee6d380be75e4d638efcfc4639a48a982cbd2ca563f35cc10564cfba30a3fe0910e7e8108ccb0782ad7b72e4e0d760b18
+Description: debug symbols for xserver-xlibre-video-voodoo
+Build-Ids: 0324ccc2d2d1b91d8f7f947eecab98ad25c9a483
+
+Package: xserver-xlibre-video-voodoo
+Architecture: amd64
+Version: 1:1.2.6.2-1
+Priority: optional
+Section: x11
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 48
+Provides: xlibre-driver-video, xserver-xorg-video-voodoo (= 1:1.2.6.2-1)
+Depends: libc6 (>= 2.2.5), xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xorg-video-voodoo
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-video-voodoo_1.2.6.2-1_amd64.deb
+Size: 12880
+MD5sum: ac8f9e55bae71ffd032b5b5eec09bcaa
+SHA1: 11d0c3d13ff7ff26871658b3651c64b788ba3fcd
+SHA256: a8be39b60f63a5b8a3a06b9358436275e4d2372c695e8abffcf6d1d2e6a82bcb
+SHA512: 21d5573208139eb12eb6b7a6461868c0d3309a6718c6eb894d35350f233ca44c2e8a5e6a3b642879164595ecf314807cfe3c10e593a755fa01a307f3b7e8cf77
+Homepage: https://github.com/X11Libre
+Description: XLibre X server -- Voodoo display driver
+ This package provides the driver for 3dfx Voodoo1 and Voodoo2 chipsets.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xf86-video-voodoo driver module.
+
+Package: xserver-xlibre-xephyr-dbgsym
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 4849
+Depends: xserver-xlibre-xephyr (= 2:25.0.0.12-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xephyr-dbgsym_25.0.0.12-1_amd64.deb
+Size: 4126400
+MD5sum: 262382160dcae7dc408a069584181c6b
+SHA1: f4823d804d3c66ba62b58c8543c9137ed3e88a32
+SHA256: fb0ab50461135e99536062c5985ddada51e75a703428500a099b3ac778714528
+SHA512: 3fe9169749cd53b674501de5dc817fb8442f0e8519e9eeb25a14af543600034d4566dfe73385351942ee7f52d2b7016e2361ae9c20ac45d308f22ead8a875a44
+Description: debug symbols for xserver-xlibre-xephyr
+Build-Ids: b35ab6f12eec568fb612ba4f0fa3e35736d8c6f1
+
+Package: xserver-xlibre-xephyr
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 2581
+Provides: xserver, xserver-xephyr (= 2:25.0.0.12-1)
+Depends: xserver-xlibre-common (>= 2:25.0.0.12-1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libepoxy0 (>= 1.5.2), libeudev1 (>= 3.2.12), libgl1, libnettle8t64, libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libunwind8, libxau6 (>= 1:1.0.11), libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.1), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-util1 (>= 0.4.0), libxcb-xkb1, libxcb-xv0 (>= 1.2), libxcb1 (>= 1.8), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
+Recommends: libgl1-mesa-dri (>= 7.1~rc1)
+Conflicts: xserver-xephyr
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xephyr_25.0.0.12-1_amd64.deb
+Size: 957212
+MD5sum: 979533db6433bcd156b76af50541a9ae
+SHA1: d96ce493cfa47ff6c97a54815090d6ae02604271
+SHA256: 322cf2f98f0d90ad2fc840e4ea26ef1b4d17d2ae584831aae326b7a1c5e28887
+SHA512: f824f4dcfc098dc6e92dbdd38a2d86b028564a1047e1cc39d15f27975c02cb11f7715718cc03b42a4d3187e5f07595ec7ec6f5ca5e8bdead114381aaf594985c
+Homepage: https://github.com/X11Libre
+Description: nested X server
+ Xephyr is an X server that can be run inside another X server,
+ much like Xnest. It is based on the kdrive X server, and as a
+ result it supports newer extensions than Xnest, including render and
+ composite.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-xnest-dbgsym
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 3313
+Depends: xserver-xlibre-xnest (= 2:25.0.0.12-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xnest-dbgsym_25.0.0.12-1_amd64.deb
+Size: 2861272
+MD5sum: b12c68bea7409252561c07bd306546b0
+SHA1: a7ddd45ba7834fc209c3f168e70eb0e41c66e7d0
+SHA256: 2f8c937caf3bfd8925692e7bbd69b6e5936982a19843917192d7ee1c6bdb0a3a
+SHA512: 0579ce5aa66af973d39a9a7e57aad85eb60a9f3abed09b0e834ce20874f56319800baed2c9616c0a5fbea9203fad59707dd84c13218d03492300b1a35a4c297d
+Description: debug symbols for xserver-xlibre-xnest
+Build-Ids: 6a981bd424b07728216effbe3b593d0c598760d5
+
+Package: xserver-xlibre-xnest
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 1742
+Provides: xnest (= 2:25.0.0.12-1), xserver
+Depends: xserver-xlibre-common (>= 2:25.0.0.12-1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libnettle8t64, libpixman-1-0 (>= 0.13.2), libselinux1 (>= 3.1~), libunwind8, libxau6 (>= 1:1.0.11), libxcb-icccm4 (>= 0.4.2), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xkb1, libxcb1, libxdmcp6, libxfont2 (>= 1:2.0.1)
+Recommends: libgl1-mesa-dri (>= 7.1~rc1)
+Conflicts: xnest
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xnest_25.0.0.12-1_amd64.deb
+Size: 664812
+MD5sum: 97c82969c7ebbd5ab1b67bdb524dc197
+SHA1: de5298543b4fba9fb313bb86f0d246a8dec7fec5
+SHA256: 3771bb17bce240ccc374096032c51db141cea2f5d5c4bf03a9a01ae98c94e9c3
+SHA512: 409514c9d013309df88d74a9830580c9bd78230f9fa17117ed3b0a3c6b26b775da5bc6fb89d1085230abff8e86a932048ba9e55d0d2d2c8aeb5ac9e23cc85eb0
+Homepage: https://github.com/X11Libre
+Description: Nested X server
+ Xnest is a nested X server that simply relays all its requests to another
+ X server, where it runs as a client.  This means that it appears as another
+ window in your current X session.  Xnest relies upon its parent X server
+ for font services.
+ .
+ Use of the Xephyr X server instead of Xnest is recommended.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre-xspice-dbgsym
+Architecture: amd64
+Version: 0.1.6.2-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xserver-xlibre-video-qxl
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 397
+Depends: xserver-xlibre-xspice (= 0.1.6.2-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xspice-dbgsym_0.1.6.2-1_amd64.deb
+Size: 361488
+MD5sum: b4a1f68d0c17ad4b2ade44aff9d6dede
+SHA1: c60e5be36183ec30908c512c438265f1364dc670
+SHA256: 89fcac9cb56a2257fb5a5e62a0303762ff144fa0e3f76b6395f17537d9d82afa
+SHA512: cd869bd105a8526dcd88ed3497fa9d762268ae7c026b901aba7aec4669b9bfad78561a9b0126c2b1aeb59f439b70e79bd3dd45c7d5f121bfff1789c02d0e57ed
+Description: debug symbols for xserver-xlibre-xspice
+Build-Ids: 079e30392a7945b62393870017994be2808b0b49
+
+Package: xserver-xlibre-xspice
+Architecture: amd64
+Version: 0.1.6.2-1
+Priority: optional
+Section: x11
+Source: xserver-xlibre-video-qxl
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 258
+Provides: xserver-xspice (= 0.1.6.2-1)
+Depends: libc6 (>= 2.38), libspice-server1 (>= 0.13.2), libxfont2 (>= 1:2.0.1), python3:any, xserver-xlibre, xorg-video-abi-28, xserver-xlibre-core (>= 25.0.0.8)
+Conflicts: xserver-xspice
+Breaks: xserver-xorg-video-qxl (<< 0.1.4-2~)
+Replaces: xserver-xorg-video-qxl (<< 0.1.4-2~)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xspice_0.1.6.2-1_amd64.deb
+Size: 95520
+MD5sum: 7122ae9f742ced5acf23d28bb36f0e29
+SHA1: ca52a5dceec3e98b101f97b1dd757247891c4640
+SHA256: 776fe87652b16f57bc9267176a97a168fed57b987fe4ad3dd4142aecfdd48781
+SHA512: b3aaf3851095b4d8d3faad0a044d95b5710892b6e83a02191d2668d133fc09e2246231212677ac057019e8d97e72de1089f9e01ceaac685f0ccb603528f02a80
+Homepage: https://github.com/X11Libre
+Description: Xspice X server
+ Xspice is an X server and Spice server in one. It consists of a wrapper script
+ for executing XLibre with the right parameters and environment variables, a
+ module names spiceqxl_drv.so implementing three drivers: a video mostly
+ identical code to the guest qxl X driver, and keyboard and mouse reading from
+ the spice inputs channel.
+ .
+ Xspice allows regular X connections, while a spice client provides the keyboard
+ and mouse and video output.
+
+Package: xserver-xlibre-xvfb-dbgsym
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 4023
+Depends: xserver-xlibre-xvfb (= 2:25.0.0.12-1)
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xvfb-dbgsym_25.0.0.12-1_amd64.deb
+Size: 3442180
+MD5sum: a930e99e1c191780ec4632d5752aa279
+SHA1: a139e35896a86babe6b62b93609c605d541a6ee4
+SHA256: a763b400bbc032639b779a691174d1575eb892e8a15bb73fa4d54bcdfccec9e4
+SHA512: 531c4ea5836ac4617dfc1365379768fe474d4cf6ec7b48f8b691bdf7a57ab32b12ba135af9aed6dfeba1cc16c8cf3345b492b0f10ad975c4de704eb063fb15b9
+Description: debug symbols for xserver-xlibre-xvfb
+Build-Ids: f73b39989fd7124101f3db6b2483e066c7779f64
+
+Package: xserver-xlibre-xvfb
+Architecture: amd64
+Version: 2:25.0.0.12-1
+Multi-Arch: foreign
+Priority: optional
+Section: x11
+Source: xlibre-server
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 2179
+Provides: xserver, xvfb (= 2:25.0.0.12-1)
+Depends: xserver-xlibre-common (>= 2:25.0.0.12-1), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.7.0), libc6 (>= 2.38), libgl1, libnettle8t64, libpixman-1-0 (>= 0.30.0), libselinux1 (>= 3.1~), libunwind8, libxau6 (>= 1:1.0.11), libxdmcp6, libxfont2 (>= 1:2.0.1)
+Recommends: xauth
+Conflicts: xvfb
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre-xvfb_25.0.0.12-1_amd64.deb
+Size: 806740
+MD5sum: ae14479b94e7796d391e920a8a621b5d
+SHA1: 7f629c9afe1915cb9544b6076681153c63fea31b
+SHA256: efdc5379a0b4f316a8c3fa4fefc1d1adc86c087f29c38cf5fbb1c63aa1d37f55
+SHA512: f66fb2712da419b8f718ef9c4c7becb6b2dc5f357306d5aa391f5aa13d7b20aded0c98e8e282809a977983b811668a4b930df6038e308ac4d9ccc22bf12380c6
+Homepage: https://github.com/X11Libre
+Description: Virtual Framebuffer 'fake' X server
+ Xvfb provides an X server that can run on machines with no display hardware
+ and no physical input devices. It emulates a dumb framebuffer using virtual
+ memory. The primary use of this server was intended to be server testing,
+ but other novel uses for it have been found, including testing clients
+ against unusual depths and screen configurations, doing batch processing with
+ Xvfb as a background rendering engine, load testing, as an aid to porting the
+ X server to a new platform, and providing an unobtrusive way to run
+ applications that don't really need an X server but insist on having one
+ anyway.
+ .
+ This package also contains a convenience script called xvfb-run which
+ simplifies the automated execution of X clients in a virtual server
+ environment. This convenience script requires the use of the xauth
+ program.
+ .
+ More information about XLibre can be found at:
+ <URL:https://github.com/X11Libre/xserver>
+ .
+ This package is built from the XLibre xserver module.
+
+Package: xserver-xlibre
+Architecture: amd64
+Version: 1:7.8+4
+Priority: optional
+Section: x11
+Source: xlibre
+Maintainer: apebl <a@pebl.cc>
+Installed-Size: 199
+Provides: xserver, xserver-xorg (= 1:7.8+4)
+Depends: xserver-xlibre-core, xserver-xlibre-video-all | xlibre-driver-video, xserver-xlibre-input-all | xlibre-driver-input, xkb-data, x11-xkb-utils
+Recommends: libgl1-mesa-dri, xserver-xlibre-legacy
+Conflicts: xserver-xorg
+Filename: dists/excalibur/pool/main/amd64/xserver-xlibre_7.8+4_amd64.deb
+Size: 57084
+MD5sum: c03491a9c2615da74a3e24524dd43617
+SHA1: 3a874ceb36f6435e7cf26653c5de206aa7ef8cc0
+SHA256: fd3826a9fb0cfce17ac35ab73e2fc229998637e9d2e8d37b4e78bd8b03b7837e
+SHA512: c89ed9dff226a3d717a6406818cb5dd3ce0d761020b353979e39a01b8f79e088595c41a3e75d6cdc2cdef0712813f03d9b1658e80323a0a353de0a20923fbf4c
+Homepage: https://github.com/X11Libre
+Description: XLibre X server
+ This package depends on the full suite of the server and drivers for the
+ XLibre X server.  It does not provide the actual server itself.
+
